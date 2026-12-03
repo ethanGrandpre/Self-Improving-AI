@@ -1,5 +1,9 @@
 # Recursive Lab
 
+## Temporary browser edition
+
+The separate [browser edition](https://ethangrandpre.github.io/Self-Improving-AI/) runs real JavaScript algorithm benchmarks with local history, source viewing, paired comparisons and emergency stopping. It requires no installation. It has no AI model or autonomous source modification; see [browser limitations](docs/README.md). All Python desktop application code and installers are preserved below and outside `docs/`.
+
 A local Python application for **bounded autonomous software experimentation**. A local language model chooses an objective from the actual source, benchmark measurements and persistent experiment history, then returns executable source changes. A separate supervisor tests each candidate, records the evidence and either rejects it or atomically changes the active version.
 
 This release is an implementation to validate on macOS, **not a demonstrated general self-improving intelligence**. No neural weights are trained. Better software is possible; continuous improvement is not guaranteed. Read [VALIDATION.md](VALIDATION.md) for the exact evidence and remaining blockers.
