@@ -8,4 +8,4 @@ History and activity persist in localStorage in this browser profile, with up to
 
 There is no language model, Python execution, generated objective, arbitrary source editing, or autonomous software improvement in this edition. Continuous mode repeats real measurements of the selected candidate until paused or the tab closes. Model intelligence and memory consumption are not measured. Algorithms are fixed and visible, and timings can vary with browser scheduling and machine load. The website does not alter device security settings or grant permission to run unapproved applications.
 
-Publish the `docs` directory from `main` using GitHub Pages. The Python application, installation scripts, source snapshots and distribution files remain outside this directory.
+GitHub Pages publishes the root of `main`; the root `index.html` opens this `docs/` application. The Python application, installation scripts, source snapshots and distribution files remain outside this directory.
